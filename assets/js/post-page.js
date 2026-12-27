@@ -87,7 +87,8 @@ function injectPostMeta() {
   if (postDate) {
     postDate.innerHTML =
       '<i class="fa-regular fa-calendar"></i> ' +
-      new Date(post.createdAt).toLocaleDateString('en-US', {
+      (post.updatedAt ? 'Updated ' : '') +
+      new Date(post.updatedAt ?? post.createdAt).toLocaleDateString('en-US', {
         year: 'numeric', month: 'long', day: 'numeric'
       });
   }

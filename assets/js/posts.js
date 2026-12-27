@@ -308,10 +308,11 @@ const rawPosts = [
   id: 13,
   category: 'Personal Care',
   href: '/blog/best-soap-for-contact-dermatitis.html',
-  title: 'Best Soap for Contact Dermatitis, Eczema & Psoriasis',
+  title: 'Best Soap for Contact Dermatitis, Eczema & Psoriasis (2027 Guide)',
   excerpt: "If your skin reacts easily, explore the best soaps for contact dermatitis, featuring gentle, fragrance free options for itching, rashes, eczema, and psoriasis.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-09T10:00:00Z',
+  updatedAt: '2026-12-27T10:00:00Z',
   img: '/assets/images/blog/best-soap-for-contact-dermatitis.jpg',
   tags: [
     'Best Soaps For Contact Dermatitis',

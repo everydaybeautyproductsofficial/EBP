@@ -105,7 +105,7 @@ function injectHeroSection(html, post, fileLabel) {
   html = replaceInner(html, '<div class="author-avatar" id="authorInitial">', '</div>', authorInitial(post.author), fileLabel, 'author initial');
   html = replaceInner(html, '<span class="author-name" id="postAuthor">', '</span>', escAuthor, fileLabel, 'author name');
 
-  const dateInner = `<i class="fa-regular fa-calendar"></i> ${formatDate(post.createdAt)}`;
+  const dateInner = `<i class="fa-regular fa-calendar"></i> ${post.updatedAt ? `Updated ${formatDate(post.updatedAt)}` : formatDate(post.createdAt)}`;
   html = replaceInner(html, '<span class="post-date" id="postDate">', '</span>', `\n        ${dateInner}\n      `, fileLabel, 'post date');
 
   html = replaceAttr(html, '<img id="postHeroImg"', 'src', post.img, fileLabel, 'hero image src');
@@ -134,7 +134,7 @@ function injectJsonLd(html, post, fileLabel) {
       obj.description = post.excerpt;
       obj.image = `${SITE_URL}${post.img}`;
       obj.datePublished = post.createdAt;
-      obj.dateModified = post.createdAt;
+      obj.dateModified = post.updatedAt ?? post.createdAt;
       obj.author = {
         '@type': 'Person',
         name: post.author.name,
