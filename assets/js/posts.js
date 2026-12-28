@@ -27,6 +27,7 @@ const rawPosts = [
   excerpt: "Discover eos body mist scents, ingredients, longevity, customer ratings, comparisons, and where to buy Vanilla Cashmere, Fresh & Cozy, and Pink Champagne.",
   author: AUTHORS.maya,
   createdAt: '2026-08-24T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/eos-body-mist-complete-guide.jpg',
   tags: [
     'Eos Body Mist',
@@ -51,6 +52,7 @@ const rawPosts = [
   excerpt: "A detailed review of Dr. Mercola Liposomal Vitamin C, including its 1,000 mg serving, benefits, ingredients, safety considerations, and suggested use.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-22T00:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/liposomal-vitamin-c.jpg',
   tags: [
     'Liposomal Vitamin C',
@@ -74,6 +76,7 @@ const rawPosts = [
   excerpt: "Adidas Vibes Dream Glaze Hair & Body Mist – is it discontinued? Find dupes, eau de parfum details, Amazon listings & original Adidas perfume for men.",
   author: AUTHORS.maya,
   createdAt: '2026-08-20T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/adidas-vibes-dream-glaze-fragrance-hair-body-mist.jpg',
   tags: [
     'Adidas Vibes Dream Glaze Fragrance Hair And Body Mist',
@@ -96,6 +99,7 @@ const rawPosts = [
   excerpt: "Learn how to use baking soda for skin whitening for dark spots, why it may irritate skin, and safer ways to fade hyperpigmentation.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-18T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/how-to-use-baking-soda-for-skin-whitening-for-dark-spots.jpg',
   tags: [
     'How To Use Baking Soda For Skin Whitening For Dark Spots',
@@ -121,6 +125,7 @@ const rawPosts = [
   excerpt: "How to get rid of oily hair without dry shampoo with natural alternatives, quick 5-minute fixes, styling tricks, and practical ways to refresh greasy roots.",
   author: AUTHORS.maya,
   createdAt: '2026-08-17T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/how-to-get-rid-of-oily-hair-without-dry-shampoo.jpg',
   tags: [
     'How To Get Rid Of Oily Hair Without Dry Shampoo',
@@ -145,6 +150,7 @@ const rawPosts = [
   excerpt: "Curious about Sadie Sink's hair and eye color? Discover her real age, height, if she has brown eyes, and whether that red hair is dyed or 100% natural.",
   author: AUTHORS.maya,
   createdAt: '2026-08-16T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/sadie-sink-hair-and-eye-color.jpg',
   tags: [
     'Sadie Sink Hair And Eye Color',
@@ -170,6 +176,7 @@ const rawPosts = [
   excerpt: "Discover the best cola fragrance perfume trend. From Cola Addict by BornToStandOut to Mancera Tonka Cola. See what they smell like, reviews, and price.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-15T00:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/cola-fragrance-perfume.jpg',
   tags: [
     'Cola Fragrance Perfume',
@@ -193,6 +200,7 @@ const rawPosts = [
   excerpt: "Learn how to keep hair dye off skin without petroleum jelly using natural methods. Remove stains fast, even when dried, in just 2 minutes at home.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-14T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/how-to-keep-hair-dye-off-skin-without-petroleum-jelly.jpg',
   tags: [
     'How To Keep Hair Dye Off Skin Without Petroleum Jelly',
@@ -218,6 +226,7 @@ const rawPosts = [
   excerpt: "Wondering why your hands get so wrinkly after a shower? Learn what causes pruney fingers, why it happens, and when the wrinkling could mean something else.",
   author: AUTHORS.maya,
   createdAt: '2026-08-13T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/why-are-my-hands-so-wrinkly-after-a-shower.jpg',
   tags: [
     'Why Are My Hands So Wrinkly After A Shower',
@@ -242,6 +251,7 @@ const rawPosts = [
   excerpt: "Is Dove soap good for eczema? See which Dove formulas are fragrance free and eczema friendly, plus dermatologist backed cleansing and moisturizing tips.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-12T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/is-dove-soap-good-for-eczema.jpg',
   tags: [
     'Is Dove Soap Good For Eczema',
@@ -266,6 +276,7 @@ const rawPosts = [
   excerpt: "Is Head and Shoulders a good shampoo for dandruff? Learn how it controls Malassezia, offers up to 99.9% dandruff protection, and helps minimize flakes.",
   author: AUTHORS.maya,
   createdAt: '2026-08-11T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/is-head-and-shoulders-a-good-shampoo-for-dandruff.jpg',
   tags: [
     'Is Head And Shoulders A Good Shampoo For Dandruff',
@@ -291,6 +302,7 @@ const rawPosts = [
   excerpt: "Is it bad to sleep with makeup? Yes. Learn how leaving makeup on while you sleep can clog pores, trigger acne, cause eye irritation and premature aging.",
   author: AUTHORS.maya,
   createdAt: '2026-08-10T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/is-bad-to-sleep-with-makeup.jpg',
   tags: [
     'Is Bad To Sleep With Makeup',
@@ -312,6 +324,7 @@ const rawPosts = [
   excerpt: "If your skin reacts easily, explore the best soaps for contact dermatitis, featuring gentle, fragrance free options for itching, rashes, eczema, and psoriasis.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-09T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/best-soap-for-contact-dermatitis.jpg',
   tags: [
     'Best Soaps For Contact Dermatitis',
@@ -334,6 +347,7 @@ const rawPosts = [
   excerpt: "Is perfume bad for your hormones? Discover what science says about toxic fragrances, harmful perfume ingredients, and their effects on hormonal health.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-08T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/is-perfume-bad-for-your-hormones.jpg',
   tags: [
     'Is Perfume Bad For Your Hormones',
@@ -356,6 +370,7 @@ const rawPosts = [
   excerpt: "Discover the top selling beauty products in the world including dermatologist-recommended skin care, Korean toner pads, The Ordinary Hyaluronic Acid 2% + B5.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-08T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/best-everyday-beauty-products.jpg',
   tags: [
     'Best Everyday Beauty Products',
@@ -378,6 +393,7 @@ const rawPosts = [
   excerpt: 'GLP-1 hair loss is more common than people admit. Here\'s what the new tirzepatide vs. semaglutide research actually shows, why it happens, and how to treat it.',
   author: AUTHORS.maya,
   createdAt: '2026-08-06T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/the-truth-about-hair-loss-glp-1.jpg',
   tags: [
     'GLP-1 Hair Loss',
@@ -396,6 +412,7 @@ const rawPosts = [
   excerpt: 'Find the best anti-aging face wash for your 40s, 50s, and 60s. Compare top-rated cleansing balms and gentle gel washes for dry, sensitive mature skin.',
   author: AUTHORS.sarah,
   createdAt: '2026-08-06T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/best-cleansers-for-mature-skin.jpg',
   tags: [
     'Best Cleansers for Mature Skin',
@@ -412,6 +429,7 @@ const rawPosts = [
   excerpt: 'Clean makeup brushes effortlessly at home. Use gentle shampoo in lukewarm water or rub bristles onto antibacterial soap to keep your brushes like new.',
   author: AUTHORS.maya,
   createdAt: '2026-08-05T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/how-to-clean-makeup-brushes.jpg',
   tags: [
     'How to Clean Makeup Brushes',
@@ -447,6 +465,7 @@ const rawPosts = [
   excerpt: "Discover the best perfume for summer female 2026 — top 10 women's fragrances, new releases for her, and long-lasting scents reviewed with honest insight.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-03T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/best-perfume-for-summer-female-2026.jpg',
   tags: [
     'best perfume for summer female 2026',
@@ -481,6 +500,7 @@ const rawPosts = [
   excerpt: 'Searching for the best face mist? We tested top hydrating sprays including BIODANCE to see which ones truly hydrate, prep skin, and give an instant glow.',
   author: AUTHORS.sarah,
   createdAt: '2026-08-01T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/best-hydrating-face-mist.jpg',
   tags: [
     'best face mist',
@@ -519,6 +539,7 @@ const rawPosts = [
   excerpt: "Colorists say Sadie Sink is behind 2026's biggest hair trend. Here's why Gen Z is ditching blonde for copper red, and how to get the look yourself.",
   author: AUTHORS.maya,
   createdAt: '2026-07-31T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/sadie-sink-red-hair-effect.jpg',
   tags: [
     'Sadie Sink hair color',
@@ -536,6 +557,7 @@ const rawPosts = [
   excerpt: 'See how Ashley Tisdale builds her bare, sun-kissed summer look in just 10 minutes — simple skincare, soft glam makeup, and the everyday routine behind her glow.',
   author: AUTHORS.maya,
   createdAt: '2026-07-31T10:00:00Z',
+  updatedAt: '2026-12-28T11:00:00Z',
   img: '/assets/images/blog/ashley-tisdale-10-minute-beauty-routine.jpg',
   tags: [
     'Ashley Tisdale',
