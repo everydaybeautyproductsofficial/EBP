@@ -24,7 +24,8 @@ const posts = rawPosts.map((p, i) => ({
   cat:     p.category ?? '',
   title:   p.title ?? '',
   excerpt: p.excerpt ?? '',
-  date:    p.createdAt
+  date:    p.updatedAt ? 'Updated ' + new Date(p.updatedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })
+         : p.createdAt
     ? new Date(p.createdAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
     : '',
   img:     p.img ?? '',
@@ -110,11 +111,7 @@ function renderFeatured() {
 // ── CARD HTML ────────────────────────────────
 function cardHTML(p) {
 
-  const date = new Date(p.date).toLocaleDateString('en-US', {
-    year: 'numeric',
-    month: 'short',
-    day: 'numeric'
-  });
+  const date = p.date; // already formatted above
   return `
   <article class="bp-card reveal" role="listitem">
     <div class="bp-card-img-wrap">

@@ -110,7 +110,7 @@ export function renderProductCard(p) {
 
 // Real blog card HTML banata hai
 export function renderBlogCard(post) {
-  const date = new Date(post.createdAt).toLocaleDateString('en-US', {
+  const date = (post.updatedAt ? 'Updated ' : '') + new Date(post.updatedAt || post.createdAt).toLocaleDateString('en-US', {
     year: 'numeric', month: 'short', day: 'numeric'
   });
   return `
