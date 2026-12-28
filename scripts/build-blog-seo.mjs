@@ -134,7 +134,7 @@ function injectJsonLd(html, post, fileLabel) {
       obj.description = post.excerpt;
       obj.image = `${SITE_URL}${post.img}`;
       obj.datePublished = post.createdAt;
-      obj.dateModified = post.createdAt;
+      obj.dateModified = post.updatedAt || post.createdAt;
       obj.author = {
         '@type': 'Person',
         name: post.author.name,
