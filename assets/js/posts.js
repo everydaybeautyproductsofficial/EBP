@@ -27,7 +27,7 @@ const rawPosts = [
   excerpt: "Eos body mist guide: compare Vanilla Cashmere, Fresh & Cozy and Pink Champagne, how long they last and how to layer them for a stronger scent.",
   author: AUTHORS.maya,
   createdAt: '2026-08-24T10:00:00Z',
-  updatedAt: '2026-12-28T11:00:00Z',
+  updatedAt: '2027-01-01T05:00:00Z',
   img: '/assets/images/blog/eos-body-mist-complete-guide.jpg',
   tags: [
     'Eos Body Mist',
@@ -76,7 +76,7 @@ const rawPosts = [
   excerpt: "Adidas Vibes Dream Glaze review: the sweet chocolate-hazelnut scent, how it wears on hair and body, and who this cozy gourmand mist suits best.",
   author: AUTHORS.maya,
   createdAt: '2026-08-20T10:00:00Z',
-  updatedAt: '2026-12-28T11:00:00Z',
+  updatedAt: '2027-01-01T05:00:00Z',
   img: '/assets/images/blog/adidas-vibes-dream-glaze-fragrance-hair-body-mist.jpg',
   tags: [
     'Adidas Vibes Dream Glaze Fragrance Hair And Body Mist',
@@ -176,7 +176,7 @@ const rawPosts = [
   excerpt: "Explore the best cola fragrance perfumes, from cherry cola to vanilla and tonka blends, with scent notes and tips for wearing sweet perfumes.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-15T00:00:00Z',
-  updatedAt: '2026-12-28T11:00:00Z',
+  updatedAt: '2027-01-01T05:00:00Z',
   img: '/assets/images/blog/cola-fragrance-perfume.jpg',
   tags: [
     'Cola Fragrance Perfume',
@@ -370,7 +370,7 @@ const rawPosts = [
   excerpt: "Discover the best everyday beauty products, from cleanser and moisturizer to SPF and viral favorites, to build a simple routine that works.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-08T10:00:00Z',
-  updatedAt: '2026-12-28T11:00:00Z',
+  updatedAt: '2027-01-01T05:00:00Z',
   img: '/assets/images/blog/best-everyday-beauty-products.jpg',
   tags: [
     'Best Everyday Beauty Products',
@@ -465,7 +465,7 @@ const rawPosts = [
   excerpt: "Top 10 summer perfumes for women in 2026, from citrus and neroli to marine and musk scents, with notes on how each one handles the heat.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-03T10:00:00Z',
-  updatedAt: '2026-12-28T11:00:00Z',
+  updatedAt: '2027-01-01T05:00:00Z',
   img: '/assets/images/blog/best-perfume-for-summer-female-2026.jpg',
   tags: [
     'best perfume for summer female 2026',
@@ -500,7 +500,7 @@ const rawPosts = [
   excerpt: "Compare the best hydrating face mists for dry, oily and sensitive skin, with our top pick, key ingredients and tips on how and when to spray.",
   author: AUTHORS.sarah,
   createdAt: '2026-08-01T10:00:00Z',
-  updatedAt: '2026-12-28T11:00:00Z',
+  updatedAt: '2027-01-01T05:00:00Z',
   img: '/assets/images/blog/best-hydrating-face-mist.jpg',
   tags: [
     'best face mist',
@@ -557,7 +557,7 @@ const rawPosts = [
   excerpt: "Recreate Ashley Tisdale's 10-minute beauty routine: quick skincare, daily SPF and soft minimal makeup for a fresh, sun-kissed summer look.",
   author: AUTHORS.maya,
   createdAt: '2026-07-31T10:00:00Z',
-  updatedAt: '2026-12-28T11:00:00Z',
+  updatedAt: '2027-01-01T05:00:00Z',
   img: '/assets/images/blog/ashley-tisdale-10-minute-beauty-routine.jpg',
   tags: [
     'Ashley Tisdale',
