@@ -212,12 +212,6 @@ body { display: flex; flex-direction: column; min-height: 100vh; }
   transform: translateY(-1px);
   box-shadow: 0 4px 16px rgba(255,153,0,0.4);
 }
-.prime-note { font-size: 0.72rem; color: var(--text-muted); margin-top: 8px; }
-.prime-note .prime-logo {
-  font-size: 0.65rem; font-weight: 900;
-  background: #232F3E; color: #FF9900;
-  padding: 2px 5px; border-radius: 3px; margin-right: 3px;
-}
 
 /* ── Pros & Cons ─────────────────────────────── */
 .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0; }
@@ -274,8 +268,6 @@ body { display: flex; flex-direction: column; min-height: 100vh; }
 }
 .comparison-table tr:last-child td { border-bottom: none; }
 .comparison-table tr:hover td { background: var(--bg-soft); }
-.comparison-table .badge-yes { color: #16a34a; font-weight: 700; }
-.comparison-table .badge-no  { color: var(--primary); font-weight: 700; }
 .comparison-table .highlight-row td { background: rgba(233,30,99,0.04); color: var(--text); font-weight: 600; }
 
 /* ── Share Bar ───────────────────────────────── */

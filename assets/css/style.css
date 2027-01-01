@@ -402,15 +402,6 @@ input, textarea {
 /* =============================================
    8. MOBILE NAV
    ============================================= */
-.mobile-logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
-  font-weight: 700;
-  font-size: 1.2rem;
-  color: var(--text);
-}
 .mobile-nav {
   position: fixed; top: var(--header-height); left: 0; right: 0;
   background: var(--bg-card);
@@ -728,10 +719,6 @@ input, textarea {
    ============================================= */
 .section { padding: 80px 24px; }
 .section-inner { max-width: 1400px; margin: 0 auto; }
-.section-inner-sm {
-  max-width: 840px;
-  margin: 0 auto;
-}
 .section-header {
   display: flex; align-items: flex-end; justify-content: space-between;
   margin-bottom: 40px;
@@ -942,22 +929,6 @@ input, textarea {
   padding: 4px 10px;
   border-radius: 50px;
 }
-.wishlist-btn {
-  position: absolute; top: 10px; right: 10px;
-  width: 32px; height: 32px;
-  background: rgba(255,255,255,0.9);
-  backdrop-filter: blur(8px);
-  border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 0.9rem;
-  border: 1px solid var(--border);
-  transition: all var(--transition);
-  opacity: 0;
-  cursor: pointer;
-}
-.product-card:hover .wishlist-btn { opacity: 1; }
-.wishlist-btn:hover { background: var(--primary); color: #fff; }
-.wishlist-btn.active { background: var(--primary); color: #fff; opacity: 1; }
 .product-card-body {
   padding: 14px;
   flex: 1;
@@ -2082,27 +2053,6 @@ input, textarea {
 }
 @media (max-width: 420px) {
   .toolbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: nowrap; }
-}
-.sort-select {
-  padding: 9px 32px 9px 14px;
-  border: 2px solid var(--border);
-  border-radius: 50px;
-  font-size: 0.85rem;
-  font-weight: 500;
-  background: var(--bg-card);
-  color: var(--text);
-  outline: none;
-  cursor: pointer;
-  appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23E91E63' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right 12px center;
-  transition: border-color var(--transition);
-}
-.sort-select:focus {
-  border-color: var(--primary);
-  background: var(--bg-card);
-  color: var(--text);
 }
 .view-toggle {
   display: flex;
@@ -3288,13 +3238,6 @@ input, textarea {
   margin-top: 6px;
   font-weight: 500;
 }
-.section-desc {
-  color: var(--text-muted);
-  font-size: 1rem;
-  line-height: 1.8;
-  margin-bottom: 40px;
-  max-width: 620px;
-}
 /* ---------- 9. MISSION & VALUES GRID ---------- */
 /* Two column layout with mission image and values list */
 .mission-grid {
@@ -3583,9 +3526,8 @@ input, textarea {
     font-size: 1rem;
   }
   /* Cards */
-  .mission-card,
   .process-card,
-  .team-card {
+.team-card {
     padding: 1.25rem;
   }
 }
@@ -3905,7 +3847,6 @@ input, textarea {
   gap: 14px;
   flex-wrap: wrap;
 }
-.blueprint-btn-read,
 .blueprint-btn-download {
   display: inline-flex;
   align-items: center;
@@ -3918,18 +3859,6 @@ input, textarea {
   text-decoration: none !important;
   white-space: nowrap;
 }
-.blueprint-btn-read {
-  background: linear-gradient(135deg, var(--primary), var(--primary-light));
-  color: #fff;
-  padding: 14px 32px;
-  border-radius: 50px;
-  font-weight: 600;
-  font-size: 0.95rem;
-  display: inline-flex; align-items: center; gap: 8px;
-  box-shadow: 0 4px 20px rgba(233,30,99,0.3);
-  transition: all var(--transition);
-}
-.blueprint-btn-read:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(233,30,99,0.4); }
 .blueprint-btn-download {
   background: #fff;
   color: var(--primary);
@@ -3952,6 +3881,5 @@ input, textarea {
   .blueprint-cta-stats { flex-wrap: wrap; }
   .blueprint-cta-stat { flex: 0 0 45%; border-right: none; margin-bottom: 16px; }
   .blueprint-cta-buttons { flex-direction: column; align-items: stretch; }
-  .blueprint-btn-read,
   .blueprint-btn-download { width: 100%; }
 }

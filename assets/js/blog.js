@@ -9,15 +9,6 @@ import { SKELETON_DELAY, isValidEmail, enableEnterToSubmit, esc } from './utils.
 
 const POSTS_PER_PAGE = 10; // ← change this to show more/fewer posts per page
 
-const CAT_ICONS = {
-  'Skin Care':         '<i class="fa-solid fa-spa"></i>',
-  'Makeup':            '<i class="fa-solid fa-wand-magic-sparkles"></i>',
-  'Hair Care':         '<i class="fa-solid fa-scissors"></i>',
-  'Fragrance':         '<i class="fa-solid fa-spray-can-sparkles"></i>',
-  'Foot, Hand & Nail': '<i class="fa-solid fa-hand-sparkles"></i>',
-  'Personal Care':     '<i class="fa-solid fa-soap"></i>',
-};
-
 // Normalize posts
 const posts = rawPosts.map((p, i) => ({
   id:      p.id ?? (i + 1),
