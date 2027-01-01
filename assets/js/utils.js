@@ -43,59 +43,6 @@ if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
   });
 }
 
-// =============================================
-// "NEW CONTENT AVAILABLE" BANNER
-// -------------------------------------------------------------
-// Pairs with service-worker.js's stale-while-revalidate strategy: a
-// returning visitor still gets their cached page instantly (fast), but
-// if the service worker's background refresh finds the content actually
-// changed (e.g. new products added to products.js, an edited blog post),
-// it posts a message here and we show a small top banner with a Refresh
-// button — so the visitor can pull the new version on demand instead of
-// only getting it, unprompted, on some future visit.
-//
-// Lives in utils.js (not main.js) because this is the one file every
-// entry script imports — main.js, shop-engine.js, blog.js, post-page.js —
-// so the banner works identically on every page, including shop.html and
-// the category pages that don't load main.js at all.
-// =============================================
-if (typeof navigator !== 'undefined' && 'serviceWorker' in navigator) {
-  navigator.serviceWorker.addEventListener('message', (event) => {
-    if (event.data?.type === 'EBP_UPDATE_AVAILABLE') showUpdateBanner();
-  });
-}
-
-let updateBannerShown = false; // avoid stacking a 2nd banner if multiple files change at once
-function showUpdateBanner() {
-  if (updateBannerShown) return;
-  updateBannerShown = true;
-
-  const bar = document.createElement('div');
-  bar.id = 'ebpUpdateBanner';
-  bar.setAttribute('role', 'status');
-  bar.style.cssText =
-    'position:fixed;top:0;left:0;right:0;z-index:99999;' +
-    'background:#E91E63;color:#fff;text-align:center;' +
-    'padding:10px 16px;font-family:inherit;font-size:0.9rem;' +
-    'display:flex;align-items:center;justify-content:center;gap:12px;' +
-    'flex-wrap:wrap;box-shadow:0 2px 10px rgba(0,0,0,0.15);';
-  bar.innerHTML =
-    '<span>🔄 New content is available.</span>' +
-    '<button id="ebpUpdateRefreshBtn" style="' +
-    'background:#fff;color:#E91E63;border:none;padding:6px 16px;' +
-    'border-radius:20px;font-weight:600;cursor:pointer;font-size:0.85rem;">' +
-    'Refresh</button>';
-
-  const attach = () => {
-    document.body.prepend(bar);
-    document.getElementById('ebpUpdateRefreshBtn')?.addEventListener('click', () => {
-      window.location.reload();
-    });
-  };
-  if (document.body) attach();
-  else document.addEventListener('DOMContentLoaded', attach);
-}
-
 // Format number with K suffix
 export function formatNumber(n) {
   if (n >= 1000) return (n / 1000).toFixed(1) + 'K';
